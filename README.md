@@ -4,6 +4,10 @@ We make music, build little experiments and bring people together in Indianapoli
 
 ## What would an orbit sound like?
 
+<p align="center">
+  <a href="https://high-noon.jocundfinch4.chatgpt.site/#return=ORBIT"><img src="https://raw.githubusercontent.com/kttklove/kttklove/main/orbit.jpg" width="312" alt="Open the Orbit Experiment. Four colorful planets circle a glowing sun."></a>
+</p>
+
 [Open the Orbit Experiment](https://high-noon.jocundfinch4.chatgpt.site/#return=ORBIT) and pick one planet to follow. Tap a beat as it travels around the sun. Slow it down. Does the beat you picked still fit?
 
 Now try [BridgeBeats](https://kttk.love/music-ing/bridgebeats/). Bring in one sound at a time. Which one would you give your planet?
